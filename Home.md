@@ -4,7 +4,7 @@ It aims to self-manage plant growth whilst collecting useful data for growth opt
 
 Feel free to use or change the code as per your needs, however, references are appreciated.
 
-I cannot take any responsibility for any malfunction, please use it at your own risk.
+*I cannot take any responsibility for any malfunction, please use it at your own risk.*
 
 ## Key Features:
 
