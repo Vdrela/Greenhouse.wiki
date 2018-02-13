@@ -2,7 +2,7 @@ This project consists of an indoor greenhouse.
 
 It aims to self-manage plant growth whilst collecting useful data for growth optimisation.
 
-Feel free to use or change the code as per your needs, however references are appreciated.
+Feel free to use or change the code as per your needs, however, references are appreciated.
 
 I cannot take any responsibility for any malfunction, please use it at your own risk.
 
