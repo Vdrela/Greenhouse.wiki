@@ -1,0 +1,1 @@
+Welcome to the Estufa2 wiki!
