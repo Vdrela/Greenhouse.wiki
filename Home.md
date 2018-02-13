@@ -1,4 +1,5 @@
 This project consists of an indoor greenhouse.
+It aims to self-manage plant growth whilst collecting useful data for growth optimisation.
 
 ## Key Features:
 
