@@ -1,16 +1,24 @@
-Welcome to the Estufa2 wiki!
+This project consists of an indoor greenhouse.
 
-# Overview:
+# Key Features:
+
+- 1
+- 2
+- 3
+
+# Components:
 
 ## Sensors
-- Air Temperature Sensor
-- Air Humidity Sensor
-- Air CO2 Sensor
-- Soil Humidity Sensor
+- 1x Air Temperature Sensor
+- 1x Air Humidity Sensor
+- 1x Air CO2 Sensor
+- 1x Soil Humidity Sensor
 
 ## Interfaces
-- LCD (20x4)
-- Wi-fi (Web Server)
+- 2x Button
+- 1x LCD (20x4)
+- 1x Micro SD Card
+- 1x Wi-fi (Web Server)
 
 ## Actuators
 - 3x 5V
