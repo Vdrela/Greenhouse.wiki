@@ -27,7 +27,7 @@ Feel free to use or change the code as per your needs, however, references are a
 - 2x Button
 - 1x LCD (20x4)
 - 1x Micro SD Card
-- 1x Wi-fi (Web Server)
+- 1x [Adafruit WiFi Breakout](https://www.adafruit.com/product/2999)
 
 ### Actuators
 - 3x 5V
