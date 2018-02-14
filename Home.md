@@ -35,4 +35,4 @@ Feel free to use or change the code as per your needs, however, references are a
 - 2x 220V
 
 ### Other
-- 1x Camera
+- 1x [JPEG Camera](https://www.adafruit.com/product/397)
