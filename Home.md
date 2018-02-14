@@ -31,8 +31,11 @@ Feel free to use or change the code as per your needs, however, references are a
 
 ### Actuators
 - 3x 5V
+   - DC 5V Waterpump
 - 3x 12V
+   - DC 12V Fan
 - 2x 220V
+   - 220V Led Grow Lights
 
 ### Other
 - 1x [JPEG Camera](https://www.adafruit.com/product/397)
