@@ -18,8 +18,8 @@ Feel free to use or change the code as per your needs, however, references are a
 ## Components:
 
 ### Sensors
-- 1x Air Temperature Sensor
-- 1x Air Humidity Sensor
+- 1x [Air Temperature Sensor](https://www.adafruit.com/product/386)
+- 1x [Air Humidity Sensor](https://www.adafruit.com/product/386)
 - 1x Air CO2 Sensor
 - 1x Soil Humidity Sensor
 
