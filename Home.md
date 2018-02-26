@@ -10,7 +10,7 @@ Feel free to use or change the code as per your needs, however, references are a
 
 - Automate lights, watering, fans, sprinklers, based on sensors and configurable parameters
 - Automatically record sensor values over time
-- Automatically take pictures
+- Automatically take pictures (for time-lapse)
 - Display live sensor values in LCD
 - Display live sensor values in Web Client
 - Configure parameters values in Web Client
