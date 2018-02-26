@@ -17,6 +17,9 @@ Feel free to use or change the code as per your needs, however, references are a
 
 ## Components:
 
+### Arduino
+- 1x [Arduino Mega 2560 Rev3](https://store.arduino.cc/usa/arduino-mega-2560-rev3)
+
 ### Sensors
 - 1x [Air Temperature Sensor](https://www.adafruit.com/product/386)
 - 1x [Air Humidity Sensor](https://www.adafruit.com/product/386)
