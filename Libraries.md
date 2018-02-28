@@ -10,7 +10,7 @@
 
 [LiquidCrystal_I2C](https://github.com/fdebrabander/Arduino-LiquidCrystal-I2C-library) - <LiquidCrystal_I2C.h>
 
-[NewLiquidCrystal](https://bitbucket.org/fmalpartida/new-liquidcrystal/downloads/Newliquidcrystal_1.3.5.zip)
+[NewLiquidCrystal](https://bitbucket.org/fmalpartida/new-liquidcrystal/downloads/Newliquidcrystal_1.3.5.zip) - <LiquidCrystal_I2C.h>
 
 ArduinoIDE - <Wire.h>
 
@@ -28,7 +28,7 @@ ArduinoIDE - <SPI.h>
 
 [DHT](https://github.com/adafruit/DHT-sensor-library) - <dht.h>
 
-[Adafruit Sensor](https://github.com/adafruit/Adafruit_Sensor)
+[Adafruit Sensor](https://github.com/adafruit/Adafruit_Sensor) - <Adafruit_Sensor.h>
 
 ### Time
 
