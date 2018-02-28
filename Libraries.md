@@ -10,6 +10,8 @@
 
 [LiquidCrystal_I2C](https://github.com/fdebrabander/Arduino-LiquidCrystal-I2C-library) - <LiquidCrystal_I2C.h>
 
+[NewLiquidCrystal](https://bitbucket.org/fmalpartida/new-liquidcrystal/downloads/Newliquidcrystal_1.3.5.zip)
+
 ArduinoIDE - <Wire.h>
 
 ### WiFi
