@@ -26,6 +26,8 @@ ArduinoIDE - <SPI.h>
 
 [DHT](https://github.com/adafruit/DHT-sensor-library) - <dht.h>
 
+[Adafruit Sensor](https://github.com/adafruit/Adafruit_Sensor)
+
 ### Time
 
 [Time](https://github.com/PaulStoffregen/Time) - <TimeLib.h>
